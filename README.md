@@ -132,10 +132,10 @@
 <table align="center" border="0" width="100%">
   <tr align="center">
     <td width="50%" style="border: none; padding: 0 5px;">
-      <img src="https://github-readme-stats.shion.dev/api?username=atorii01&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false" />
+      <img src="https://github-readme-stats.shion.dev/api?username=atorii01&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&hide_rank=true" />
     </td>
     <td width="50%" style="border: none; padding: 0 5px;">
-      <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=atorii01&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
+      <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=atorii01&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
     </td>
   </tr>
 </table>
